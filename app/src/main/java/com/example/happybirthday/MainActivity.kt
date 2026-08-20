@@ -67,8 +67,8 @@ fun GreetingText (message: String, from:String, modifier: Modifier= Modifier) {
                 text = from,
                 fontSize = 36.sp,
                 modifier = Modifier
-                    .padding (16.dp)
-                    .align(alignment = Alignment.End)
+                    .padding(16.dp)
+                    .align(alignment = Alignment.CenterHorizontally)
             )
         }
     }
